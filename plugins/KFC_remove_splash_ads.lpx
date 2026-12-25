@@ -1,0 +1,17 @@
+#!name=肯德基去广告
+#!desc=移除肯德基App开屏广告。拦截开屏广告预加载配置并返回空数据，点开App直接进入首页，无白屏等待。不影响首页信息流、弹窗等其他推广内容。
+#!openUrl=https://apps.apple.com/app/id587238847
+#!author=Muse
+#!tag=去广告
+#!system=
+#!system_version=
+#!loon_version=3.5.5(1037)
+#!icon=https://m4a1dada.github.io/Loon-Plugin-Collection/icons/KFC_v3.png
+#!date=2026-12-25
+
+[Rewrite]
+# 开屏广告预加载配置
+request if ${url} ~= /^https:\/\/res\.kfc\.com\.cn\/CRM\/kfcad\//i then reject_dict(200)
+
+[Mitm]
+hostname=res.kfc.com.cn
