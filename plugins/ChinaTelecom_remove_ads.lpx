@@ -10,9 +10,13 @@
 #!icon=https://hub.kelee.one/icon/app/ChinaTelecom.png
 #!date=2026-12-25
 
+[General]
+# 登录域名证书校验严格，绕过代理保证正常登录
+skip-proxy = appgologin.189.cn, appgologinsz.189.cn
+
 [Rewrite]
 # 开屏活动配置
 request if ${url} ~= /^https:\/\/appupdates\.189\.cn\/actives\/multiactiveiosclient\.json/i then reject_dict(200)
 
 [Mitm]
-hostname=appupdates.189.cn, -appgologinsz.189.cn
+hostname=appupdates.189.cn, -appgologin.189.cn, -appgologinsz.189.cn
