@@ -1,0 +1,18 @@
+#!name=虎扑隐藏深聊
+#!desc=移除虎扑首页底部 tab 中的「深聊」和「发帖」入口，只保留首页、专区、我的。
+#!openUrl=https://apps.apple.com/app/id906632439
+#!author=Muse[https://github.com/Angelfishxy/loon-scripts]
+#!tag=虎扑隐藏深聊
+#!system=
+#!system_version=
+#!loon_version=3.5.5(1037)
+#!homepage=https://github.com/Angelfishxy/loon-scripts
+#!icon=https://hub.kelee.one/icons/app/HUPU.png
+#!date=2026-12-26
+
+[Script]
+# 底部导航移除深聊 tab
+response if ${url} ~= /^https:\/\/games\.mobileapi\.hupu\.com\/\d\/[\d.]+\/bplapi\/device\/v1\/nav\/getBottomNav/i then script("https://gh-proxy.org/https://raw.githubusercontent.com/Angelfishxy/loon-scripts/main/scripts/hupu_remove_deeptalk.js") with tag="虎扑隐藏深聊", requires_body=true
+
+[MitM]
+hostname=games.mobileapi.hupu.com
