@@ -11,4 +11,4 @@ Loon 自用插件和规则。
 
 | 名称 | 说明 | 链接 |
 | --- | --- | --- |
-| 肯德基去广告 | 移除肯德基 App 开屏广告，直接进入首页 | [KFC_remove_splash_ads.lpx](https://raw.githubusercontent.com/Angelfishxy/loon-scripts/main/plugins/KFC_remove_splash_ads.lpx) |
+| 肯德基去广告 | 移除肯德基 App 开屏广告，直接进入首页 | [KFC_remove_splash_ads.lpx](https://gh-proxy.org/https://raw.githubusercontent.com/Angelfishxy/loon-scripts/main/plugins/KFC_remove_splash_ads.lpx) |
