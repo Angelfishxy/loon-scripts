@@ -1,0 +1,18 @@
+#!name=中国电信去广告
+#!desc=移除中国电信App开屏广告。拦截开屏活动配置并返回空数据，点开App直接进入首页，无白屏等待。
+#!openUrl=https://apps.apple.com/app/id513836029
+#!author=Muse[https://github.com/Angelfishxy/loon-scripts]
+#!tag=去广告
+#!system=
+#!system_version=
+#!loon_version=3.5.5(1037)
+#!homepage=https://github.com/Angelfishxy/loon-scripts
+#!icon=https://hub.kelee.one/icon/app/ChinaTelecom.png
+#!date=2026-12-25
+
+[Rewrite]
+# 开屏活动配置
+request if ${url} ~= /^https:\/\/appupdates\.189\.cn\/actives\/multiactiveiosclient\.json/i then reject_dict(200)
+
+[Mitm]
+hostname=appupdates.189.cn, -appgologinsz.189.cn
