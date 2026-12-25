@@ -18,5 +18,11 @@ skip-proxy = appgologin.189.cn, appgologinsz.189.cn
 # 开屏活动配置
 request if ${url} ~= /^https:\/\/appupdates\.189\.cn\/actives\/multiactiveiosclient\.json/i then reject_dict(200)
 
+# 开屏场景配置
+request if ${url} ~= /^https:\/\/appgoadsz\.189\.cn\/query\/queryH5SplitScenes/i then reject_dict(200)
+
+# 广告素材
+request if ${url} ~= /^https:\/\/w\.189\.cn\/bigdata\//i then reject_dict(200)
+
 [Mitm]
-hostname=appupdates.189.cn, -appgologin.189.cn, -appgologinsz.189.cn
+hostname=appupdates.189.cn, appgoadsz.189.cn, w.189.cn, -appgologin.189.cn, -appgologinsz.189.cn
